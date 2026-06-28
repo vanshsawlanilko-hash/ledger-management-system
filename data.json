@@ -1,0 +1,116 @@
+{
+  "customers": [
+    {
+      "id": 1,
+      "name": "Rajesh"
+    },
+    {
+      "id": 2,
+      "name": "Amit"
+    },
+    {
+      "id": 3,
+      "name": "Suresh"
+    },
+    {
+      "id": 4,
+      "name": "Mohan"
+    },
+    {
+      "id": 5,
+      "name": "Mohan"
+    },
+    {
+      "id": 6,
+      "name": "Monu"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "customerId": 1,
+      "type": "sale",
+      "amount": 5000,
+      "date": "2026-05-21"
+    },
+    {
+      "id": 3,
+      "customerId": 2,
+      "type": "sale",
+      "amount": 3000,
+      "date": "2026-05-22"
+    },
+    {
+      "id": 4,
+      "customerId": 1,
+      "type": "sale",
+      "amount": 5000,
+      "date": "2026-05-23"
+    },
+    {
+      "id": 4,
+      "customerId": 1,
+      "type": "sale",
+      "amount": 5000,
+      "date": "2026-05-28"
+    },
+    {
+      "id": 5,
+      "customerId": 1,
+      "type": "sale",
+      "amount": 5000,
+      "date": "2026-05-28"
+    },
+    {
+      "id": 6,
+      "customerId": 1,
+      "type": "sale",
+      "amount": 5000,
+      "date": "2026-06-04"
+    },
+    {
+      "id": 7,
+      "customerId": 1,
+      "type": "sale",
+      "amount": 5000,
+      "date": "2026-06-04"
+    },
+    {
+      "id": 8,
+      "customerId": 1,
+      "type": "sale",
+      "amount": 5000,
+      "date": "2026-06-04"
+    },
+    {
+      "id": 9,
+      "customerId": 1,
+      "type": "sale",
+      "amount": 5000,
+      "date": "2026-06-04"
+    },
+    {
+      "id": 10,
+      "customerId": 1,
+      "type": "sale",
+      "amount": 5000,
+      "date": "2026-06-04"
+    }
+  ],
+  "expenses": [
+    {
+      "id": 1,
+      "category": "Fuel",
+      "description": "Truck diesel",
+      "amount": 1800,
+      "date": "2026-06-28"
+    },
+    {
+      "id": 2,
+      "category": "Fuel",
+      "description": "Truck diesel",
+      "amount": 1800,
+      "date": "2026-06-28"
+    }
+  ]
+}
