@@ -5,11 +5,14 @@ const router = express.Router();
 const {
   getAllCustomers,
   addCustomer,
-  getCustomerById,
-  getCustomerBalance,
-  getCustomerStatement
+  updateCustomer,
+  deleteCustomer
 } = require("../services/customerService");
 
+const {
+  getCustomerBalance,
+  getCustomerStatement
+} = require("../services/transactionService");
 router.get("/", async (req, res) => {
 
   try {
@@ -22,6 +25,7 @@ router.get("/", async (req, res) => {
   }
 
   catch (error) {
+    console.error(error);
 
     res.status(500).json({
       error: error.message
@@ -52,14 +56,65 @@ router.post("/", async (req, res) => {
 
 });
 
-router.get("/:customerId/balance", async (req, res) => {
+router.put("/:customerId", async (req, res) => {
 
   try {
 
     const customerId =
       Number(req.params.customerId);
 
-    await getCustomerById(customerId);
+    const customer =
+      await updateCustomer(customerId, req.body.name);
+
+    res.json(customer);
+
+  }
+
+  catch (error) {
+
+    const status =
+      error.message === "Customer does not exist" ? 404 : 400;
+
+    res.status(status).json({
+      error: error.message
+    });
+
+  }
+
+});
+
+router.delete("/:customerId", async (req, res) => {
+
+  try {
+
+    const customerId =
+      Number(req.params.customerId);
+
+    await deleteCustomer(customerId);
+
+    res.status(204).send();
+
+  }
+
+  catch (error) {
+
+    const status =
+      error.message === "Customer does not exist" ? 404 : 400;
+
+    res.status(status).json({
+      error: error.message
+    });
+
+  }
+
+});
+
+router.get("/:customerId/balance", async (req, res) => {
+
+  try {
+
+    const customerId =
+      Number(req.params.customerId);
 
     const balance =
       await getCustomerBalance(customerId);
@@ -84,8 +139,6 @@ router.get("/:customerId/statement", async (req, res) => {
 
     const customerId =
       Number(req.params.customerId);
-
-    await getCustomerById(customerId);
 
     const statement =
       await getCustomerStatement(customerId);

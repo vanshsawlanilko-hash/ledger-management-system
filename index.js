@@ -1,17 +1,18 @@
 const {
   getCustomerTransactions,
-  searchTransactionsByType,
-  deleteTransaction
+  searchTransactionsByType
 } = require("./services/transactionService");
 
-console.log(
-  getCustomerTransactions(1)
-);
+async function main() {
 
-console.log(
-  searchTransactionsByType("sale")
-);
+  console.log(
+    await getCustomerTransactions(1)
+  );
 
-deleteTransaction(2);
+  console.log(
+    await searchTransactionsByType("sale")
+  );
 
-console.log("Transaction Deleted");
+}
+
+main();

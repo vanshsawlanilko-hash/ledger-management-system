@@ -23,6 +23,10 @@
     {
       "id": 6,
       "name": "Monu"
+    },
+    {
+      "id": 7,
+      "name": "Vansh"
     }
   ],
   "transactions": [
@@ -95,6 +99,97 @@
       "type": "sale",
       "amount": 5000,
       "date": "2026-06-04"
+    },
+    {
+      "id": 11,
+      "customerId": 3,
+      "type": "sale",
+      "amount": 5000,
+      "date": "2026-08-23"
+    },
+    {
+      "id": 12,
+      "customerId": 3,
+      "type": "payment",
+      "amount": 5000,
+      "date": "2026-08-23"
+    },
+    {
+      "id": 13,
+      "customerId": 1,
+      "type": "payment",
+      "amount": 49000,
+      "date": "2026-08-23"
+    },
+    {
+      "id": 14,
+      "customerId": 4,
+      "type": "sale",
+      "amount": 70000,
+      "date": "2026-08-23"
+    },
+    {
+      "id": 15,
+      "customerId": 4,
+      "type": "payment",
+      "amount": 56000,
+      "date": "2026-08-23"
+    },
+    {
+      "id": 16,
+      "customerId": 2,
+      "type": "payment",
+      "amount": 2000,
+      "date": "2026-08-23"
+    },
+    {
+      "id": 17,
+      "customerId": 1,
+      "type": "sale",
+      "amount": 4000,
+      "date": "2026-08-23"
+    },
+    {
+      "id": 18,
+      "customerId": 6,
+      "type": "sale",
+      "amount": 30000,
+      "date": "2026-08-23"
+    },
+    {
+      "id": 19,
+      "customerId": 6,
+      "type": "payment",
+      "amount": 23000,
+      "date": "2026-08-23"
+    },
+    {
+      "id": 20,
+      "customerId": 7,
+      "type": "sale",
+      "amount": 20000,
+      "date": "2026-08-23"
+    },
+    {
+      "id": 21,
+      "customerId": 7,
+      "type": "payment",
+      "amount": 12000,
+      "date": "2026-08-23"
+    },
+    {
+      "id": 22,
+      "customerId": 1,
+      "type": "sale",
+      "amount": 20000,
+      "date": "2026-08-25"
+    },
+    {
+      "id": 23,
+      "customerId": 1,
+      "type": "payment",
+      "amount": 4500,
+      "date": "2026-08-25"
     }
   ],
   "expenses": [
@@ -111,6 +206,20 @@
       "description": "Truck diesel",
       "amount": 1800,
       "date": "2026-06-28"
+    },
+    {
+      "id": 3,
+      "category": "Fuel",
+      "description": "Truck diesel",
+      "amount": 1800,
+      "date": "2026-06-28"
+    },
+    {
+      "id": 4,
+      "category": "fuel",
+      "description": "truck disel",
+      "amount": 5677,
+      "date": "2026-08-23"
     }
   ]
 }
